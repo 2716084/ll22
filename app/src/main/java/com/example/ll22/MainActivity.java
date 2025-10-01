@@ -47,7 +47,7 @@ public class MainActivity extends AppCompatActivity implements AdapterView.OnIte
         imgList.add(R.drawable.tulip);
         imgList.add(R.drawable.lily);
     }
-
+    .
     @Override
     public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
         Toast.makeText(this, "item number "+position+ " Clicked !"

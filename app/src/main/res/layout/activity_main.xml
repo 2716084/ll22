@@ -17,7 +17,7 @@
         android:dividerHeight="3dp"
         tools:layout_editor_absoluteX="16dp"
         tools:layout_editor_absoluteY="0dp" />
-
+.
     <ImageView
         android:layout_width="200dp"
         android:layout_height="200dp"
